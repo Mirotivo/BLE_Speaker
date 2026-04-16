@@ -1,0 +1,5 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "ESP32-H2-MINI-1-H2")(type "KiCad")(uri "${KIPRJMOD}/Symbol/ESP32-H2-MINI-1-H2.kicad_sym")(options "")(descr ""))
+  (lib (name "SLW-1277545-3A-RA-N-D")(type "KiCad")(uri "${KIPRJMOD}/Symbol/SLW-1277545-3A-RA-N-D.kicad_sym")(options "")(descr ""))
+)
